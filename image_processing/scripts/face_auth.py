@@ -7,6 +7,8 @@ import pandas as pd
 from skimage import data as skdata
 from skimage.feature import Cascade, hog, local_binary_pattern
 
+import utils.transport
+import utils.session
 DEFAULT_MODEL_PATH = Path(__file__).resolve().parent.parent / "models" / "face_model.pkl"
 
 FACE_SIZE = 128
