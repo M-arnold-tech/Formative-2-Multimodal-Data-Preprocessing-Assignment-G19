@@ -13,6 +13,8 @@ from src.voice_verification.voice_model import verify_voice
 sys.path.insert(0, str(FACE_SCRIPT_DIR))
 from face_auth import predict_face  # the facial recognition model built by the team
 
+import utils.transport
+import utils.session
 # DEMO ONLY: team members are not customers in the dataset, so each one is given a sample customer
 DEMO_CUSTOMERS = {"arnold": 100, "crispin": 101, "gaju": 102, "linda": 103}
 
