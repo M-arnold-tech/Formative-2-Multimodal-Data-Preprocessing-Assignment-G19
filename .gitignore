@@ -11,3 +11,5 @@ data/demo_photos/
 data/images/
 data/unauthorized/
 image_processing/notebook_output/
+config.bat
+node_modules
